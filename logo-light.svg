@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="40" viewBox="0 0 236 40" role="img" aria-label="Lancaster OH Water Damage Pros">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF5F9E"/><stop offset="1" stop-color="#FFA64D"/></linearGradient></defs>
+<path d="M20 2 L38 17 H33 V35 H7 V17 H2 Z" fill="none" stroke="url(#g)" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M20 12 C20 12 12.5 21 12.5 26 a7.5 7.5 0 0 0 15 0 C27.5 21 20 12 20 12 Z" fill="url(#g)"/>
+<text x="48" y="18" font-family="Outfit,Arial,Helvetica,sans-serif" font-size="15" font-weight="700" fill="#FBF7FF" letter-spacing=".2">LANCASTER OH</text>
+<text x="48" y="35" font-family="Outfit,Arial,Helvetica,sans-serif" font-size="14" font-weight="500" fill="#B4ACC4" letter-spacing=".4">Water Damage Pros</text>
+</svg>
